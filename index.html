@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="DWP Converter Mobile — mobile sample tools and DWP format research.">
+  <title>DWP Converter Mobile — Sample tools for Android</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="DWP Converter Mobile home"><img src="assets/logo.svg" alt=""/><span>DWP <b>Converter</b><small>MOBILE</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav"><a href="index.html">Home</a><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="research.html">Research</a><a href="docs.html">Docs</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> ANDROID AUDIO TOOLKIT · IN DEVELOPMENT</p>
+        <h1>Samples.<br><em>Mapped.</em><br>Made mobile.</h1>
+        <p class="lead">A mobile-first toolkit for WAV sample editing, mapping, and exploring the DirectWave DWP format — built with Android in mind.</p>
+        <div class="hero-actions"><a class="button primary" href="#features">Explore features <span>↘</span></a><a class="button secondary" href="#roadmap">View roadmap</a></div>
+        <div class="version-line"><span class="badge">APP · 1.2</span><span>DWP Analyzer prototype</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of an audio waveform and keyboard">
+        <div class="visual-glow"></div><div class="wave-card"><div class="wave-head"><span>WAVEFORM / PREVIEW</span><span class="wave-live">● READY</span></div><div class="wave" aria-hidden="true"></div><div class="wave-foot"><span>sample.wav</span><span>MONO / STEREO</span></div></div>
+        <div class="keyboard" aria-hidden="true"><div class="keys"></div><div class="black-keys"></div></div>
+        <div class="float-chip chip-a">WAV <b>IMPORT</b></div><div class="float-chip chip-b">DWP <b>ANALYZE</b></div>
+      </div>
+    </section>
+    <section class="section" id="features">
+      <div class="section-heading"><p class="eyebrow">TOOLS / CURRENT & PLANNED</p><h2>Built around<br>your samples.</h2><p>Feature status is shown honestly: available prototypes are separated from features still in development.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">∿</div><span class="status available">Prototype</span><h3>Waveform & sample tools</h3><p>Import audio, inspect samples, and explore the editor workflow.</p></article>
+        <article class="feature"><div class="feature-icon">⌘</div><span class="status available">Prototype</span><h3>DWP Analyzer</h3><p>Inspect marker structures and compare fields in DWP files.</p></article>
+        <article class="feature"><div class="feature-icon">♬</div><span class="status planned">Planned</span><h3>Sample mapping</h3><p>Organize sample zones and prepare note ranges for instruments.</p></article>
+        <article class="feature"><div class="feature-icon">⇧</div><span class="status planned">Research</span><h3>Real DWP export</h3><p>Investigating the format before promising a compatible exporter.</p></article>
+      </div>
+    </section>
+    <section class="research section" id="research"><div class="research-panel"><div><p class="eyebrow">FORMAT LAB</p><h2>Research before<br>reconstruction.</h2><p>We compare sample zones, metadata markers, and audio blocks across real DWP files. Observations are documented separately from hypotheses; compatibility is not claimed until tested.</p><a class="text-link" href="#roadmap">See the roadmap ↗</a></div><div class="lab-visual"><div class="lab-top"><span>STRUCTURE SCAN</span><span>F5 — FF</span></div><div class="marker-row"><i>F5</i><i>F6</i><i>F7</i><i>F8</i><i>F9</i><i>FA</i><i>FB</i><i>FC</i></div><div class="lab-bars"><span style="height:24%"></span><span style="height:53%"></span><span style="height:36%"></span><span style="height:83%"></span><span style="height:45%"></span><span style="height:66%"></span><span style="height:28%"></span><span style="height:92%"></span><span style="height:48%"></span><span style="height:71%"></span><span style="height:38%"></span><span style="height:59%"></span><span style="height:25%"></span><span style="height:79%"></span><span style="height:47%"></span><span style="height:32%"></span><span style="height:62%"></span><span style="height:86%"></span><span style="height:39%"></span><span style="height:57%"></span><span style="height:29%"></span><span style="height:73%"></span><span style="height:43%"></span><span style="height:90%"></span></div><div class="lab-bottom"><span>BYTE VIEW / PREVIEW GRAPHIC</span><span>RESEARCH BUILD</span></div></div></div></section>
+    <section class="section" id="roadmap"><div class="section-heading"><p class="eyebrow">ROADMAP</p><h2>One step at a time.</h2></div><div class="roadmap">
+      <div class="road-item done"><div class="road-mark">✓</div><div><span class="road-version">1.2 · DONE</span><h3>DWP Analyzer prototype</h3><p>Marker scan and structure inspection. User reports the prototype runs successfully.</p></div></div>
+      <div class="road-item active"><div class="road-mark">→</div><div><span class="road-version">1.3 · PLANNED</span><h3>Analyzer improvements</h3><p>Boundary handling, clearer findings, and TXT report export.</p></div></div>
+      <div class="road-item"><div class="road-mark">○</div><div><span class="road-version">1.4 · WEBSITE</span><h3>Website companion</h3><p>Responsive product site, download page, and release notes.</p></div></div>
+      <div class="road-item"><div class="road-mark">○</div><div><span class="road-version">FUTURE</span><h3>WAV → DWP export</h3><p>Continue format research and compatibility testing before implementation claims.</p></div></div>
+    </div></section>
+    <section class="downloads section" id="downloads"><div class="download-box"><div><p class="eyebrow">DOWNLOADS</p><h2>Builds will be<br>listed here.</h2><p>Release links are not configured in this preview. Add verified APK and source ZIP URLs when ready.</p></div><div class="download-actions"><button class="button secondary" disabled>APK · Not linked yet</button><button class="button secondary" disabled>Source ZIP · Not linked yet</button></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><img src="assets/logo.svg" alt=""/><span>DWP <b>Converter</b><small>MOBILE</small></span></a><p>Independent development project. DirectWave and FL Studio Mobile are trademarks of their respective owners. This project is not affiliated with Image-Line.</p><span class="copyright">© <span id="year"></span> DWP Converter Mobile · Preview website</span><div class="footer-links"><a href="downloads.html">Downloads</a><a href="releases.html">Releases</a><a href="research.html">Research</a><a href="docs.html">Docs</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
